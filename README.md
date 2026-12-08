@@ -4,7 +4,7 @@
 
 * **Тема:** Системы счисления (информатика, 10 класс)
 * **Автор:** Пузыревская Наталья Леонидовна, группа МиИ-5117241, 2026 г.
-* **Опубликованная версия (GitHub Pages):** https://github.io
+* **Опубликованная версия (GitHub Pages):** [https://github.io](https://natasha-mii.github.io/trainer-puzyrevskaya/)
 
 ---
 
